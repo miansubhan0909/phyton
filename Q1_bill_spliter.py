@@ -9,4 +9,4 @@ per_head= t_bill / people
 print("The total bill is =", t_bill)
 print("The tip is =" ,tip)
 print(" The bill per person is =", per_head)
-print("-- The prpgram End --")
+print("-- The prpgram End --") 
