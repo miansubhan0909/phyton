@@ -3,7 +3,7 @@ students = {
     "Ali": 85,
     "Ayesha": 92,
     "Ahmed": 76,
-    "Sara": 68,
+    "Sara": 68,  
     "Usman": 55
 }
 
