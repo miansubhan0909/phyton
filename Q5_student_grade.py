@@ -1,4 +1,4 @@
-print("--  the program to calculate student grades  --")
+print("--  the program to calculate student grades  --") 
 students = {
     "Ali": 85,
     "Ayesha": 92,
