@@ -15,4 +15,4 @@ while attamp < 5:
       print("Sorry you guess the wrong number")
 else:  
     print("You have used all your attempts. The secreat number was", guess_no)
-print("-- The prpgram End --")
+print("-- The prpgram End --") 
