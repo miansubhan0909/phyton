@@ -13,6 +13,6 @@ while attamp < 5:
       break
     else:
       print("Sorry you guess the wrong number")
-else:
+else:  
     print("You have used all your attempts. The secreat number was", guess_no)
 print("-- The prpgram End --")
